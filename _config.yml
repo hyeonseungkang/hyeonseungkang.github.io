@@ -216,6 +216,13 @@ sections:
     title: "자격사항"
     type: "history"
     items:
+      - period: "2026년 12월 18일"
+        title: "빅데이터분석기사"
+      - period: "2026년 12월 15일"
+        title: "Red Hat Certified System Administrator"
+      - period: "2026년 12월 4일"
+        title: "리눅스마스터"
+        description: "1급"
       - period: "2025년 12월 12일"
         title: "SQL 개발자(SQLD)"
       - period: "2025년 9월 5일"
