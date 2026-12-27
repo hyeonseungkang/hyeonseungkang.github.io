@@ -24,10 +24,10 @@ sections:
     items:
       - period: "2018년 3월 - 2021년 2월"
         main: "부산고등학교 졸업"
-      - period: "2022년 3월 - 현재"
-        main: "아주대학교 경영인텔리전스학과 재학"
-      - period: "2023년 3월 - 현재"
-        main: "아주대학교 인공지능융합학과 복수전공 재학"
+      - period: "2022년 3월 - 2027년 8월"
+        main: "아주대학교 경영인텔리전스학과 졸업예정"
+      - period: "2023년 3월 - 2027년 8월"
+        main: "아주대학교 인공지능융합학과 복수전공 졸업예정"
 
   - id: "프로젝트"
     title: "프로젝트"
@@ -216,6 +216,13 @@ sections:
     title: "자격사항"
     type: "history"
     items:
+      - period: "2026년 12월 18일"
+        title: "빅데이터분석기사"
+      - period: "2026년 12월 15일"
+        title: "Red Hat Certified System Administrator"
+      - period: "2026년 12월 4일"
+        title: "리눅스마스터"
+        description: "1급"
       - period: "2025년 12월 12일"
         title: "SQL 개발자(SQLD)"
       - period: "2025년 9월 5일"
